@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer's Notebook</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="notebook">
+        <header class="notebook-header">
+            <h1 class="typewriter" id="title">Developer's Notebook</h1>
+            <div class="date" id="current-date"></div>
+        </header>
+        
+        <main class="notebook-content">
+            <div class="editor-section">
+                <button id="toggle-editor" class="editor-toggle">✏️ Write New Post</button>
+                <div id="editor-container" class="editor-container hidden">
+                    <div class="editor-header">
+                        <input type="text" id="post-title" placeholder="Post title..." class="title-input">
+                        <div class="editor-actions">
+                            <button id="preview-btn" class="action-btn">👁️ Preview</button>
+                            <button id="publish-btn" class="action-btn primary">📝 Publish</button>
+                            <button id="cancel-btn" class="action-btn">❌ Cancel</button>
+                        </div>
+                    </div>
+                    <textarea id="markdown-editor" placeholder="Write your post in markdown...
+
+# Example Header
+Your content here...
+
+## Code Example
+```javascript
+console.log('Hello, world!');
+```
+
+- List item 1
+- List item 2
+
+**Bold text** and *italic text*"></textarea>
+                    <div id="preview-container" class="preview-container hidden">
+                        <div class="preview-header">Preview:</div>
+                        <div id="preview-content" class="preview-content"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="posts-container">
+                <!-- Posts will be loaded here -->
+            </div>
+        </main>
+        
+        <div class="loading" id="loading">Loading posts...</div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
